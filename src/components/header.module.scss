@@ -1,0 +1,151 @@
+.header_wrapper {
+    background: #ffffff;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.11);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 14.563px 0;
+
+    @media (max-width: 480px) {
+        padding: 10px 0;
+    }
+
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .logo {
+            @media (max-width: 480px) {
+                max-width: 120px;
+            }
+        }
+
+        .navDesktop {
+            display: flex;
+            gap: 45px;
+            align-items: center;
+
+            @media (max-width: 1024px) {
+                gap: 22px;
+                display: none;
+            }
+
+            a {
+                font-style: normal;
+                font-weight: 600;
+                font-size: 15px;
+                line-height: 18px;
+                letter-spacing: 0.04em;
+                color: #7e75a7;
+            }
+        }
+
+        .button_group {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+
+            @media (max-width: 1024px) {
+                gap: 12px;
+            }
+            .navButton {
+                border: 1px solid #032433;
+                border-radius: 31px;
+                font-style: normal;
+                font-weight: 500;
+                font-size: 15px;
+                line-height: 18px;
+                letter-spacing: 0.04em;
+                text-transform: capitalize;
+                color: #032433;
+                padding: 12.5px 25.3px;
+
+                @media (max-width: 580px) {
+                    display: none;
+                }
+                &.contact {
+                    font-weight: 600;
+                    color: #ffffff;
+                    background-color: #032433;
+                }
+            }
+            .navToggle {
+                display: none;
+                font-size: 24px;
+                background: none;
+                border: none;
+                cursor: pointer;
+
+                @media (max-width: 1024px) {
+                    display: block;
+                }
+            }
+        }
+    }
+}
+
+.navMobile {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    padding: 20px;
+    position: fixed;
+    top: 70px;
+    left: 0;
+    right: 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+    transform: translateY(-100%);
+    transition: transform 0.3s ease-in-out;
+    // gap: 10px;
+    @media (max-width: 480px) {
+        transform: translateY(-120%);
+    }
+    &.active {
+        transform: translateY(12px);
+        @media (max-width: 480px) {
+            transform: translateY(-15px);
+        }
+    }
+
+    a {
+        font-style: normal;
+        font-weight: 600;
+        font-size: 15px;
+        line-height: 18px;
+        letter-spacing: 0.04em;
+        color: #7e75a7;
+        padding: 10px 0;
+    }
+}
+
+/* Responsive Design */
+// @media (max-width: 992px) {
+//     .header {
+//         padding: 20px;
+//         .navDesktop {
+//             display: none;
+//         }
+//         .navToggle {
+//             display: block;
+//         }
+//     }
+
+//     .navMobile {
+//         display: flex;
+//     }
+
+//     .hero,
+//     .content,
+//     .strategySection {
+//         padding: 20px;
+//     }
+
+//     .content .illustration img {
+//         max-width: 200px;
+//     }
+//     .strategySection .cards .card {
+//         width: 150px;
+//     }
+// }

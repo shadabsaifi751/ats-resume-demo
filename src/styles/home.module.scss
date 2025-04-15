@@ -1,0 +1,252 @@
+.main {
+    .hero {
+        background: #fff5f5;
+        padding: 44px 0;
+        position: relative;
+        background: url("../assets/bg.svg") no-repeat center center / cover;
+        height: 165px;
+        width: 100%;
+        text-align: center;
+
+        h1 {
+            font-style: normal;
+            font-weight: 600;
+            font-size: 43px;
+            line-height: 52px;
+            text-align: center;
+            letter-spacing: 0.04em;
+            text-transform: capitalize;
+            color: #032433;
+
+            @media (max-width: 480px) {
+                font-size: 32px;
+            }
+        }
+
+        .breadcrumb {
+            background: #fa1239;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-style: normal;
+            font-weight: 600;
+            font-size: 15px;
+            line-height: 18px;
+            letter-spacing: 0.04em;
+            text-transform: capitalize;
+            padding: 10px 22px;
+            color: #ffffff;
+            width: 232px;
+            justify-content: center;
+            bottom: -19px;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            cursor: pointer;
+        }
+    }
+
+    .content {
+        padding: 86px 0 107px 0;
+        display: grid;
+        grid-template-columns: 1fr 448.24px;
+        gap: 141px;
+
+        @media (max-width: 1199px) {
+            gap: 32px;
+            grid-template-columns: 1fr 360px;
+        }
+        @media (max-width: 1024px) {
+            gap: 70px;
+            grid-template-columns: 1fr 360px;
+        }
+        @media (max-width: 992px) {
+            gap: 60px;
+            grid-template-columns: 1fr;
+        }
+        @media (max-width: 440px) {
+            gap: 40px;
+        }
+        @media (max-width: 320px) {
+            padding-bottom: 60px;
+        }
+
+        /* Left side with image */
+        .hero__image_container {
+            // flex: 1;
+            position: relative;
+            // max-width: 540px;
+
+            .hero__image {
+                max-width: 100%;
+                height: auto;
+                display: block;
+                margin: 0 auto;
+            }
+        }
+
+        .hero__content {
+            .hero__heading {
+                font-style: normal;
+                font-weight: 700;
+                font-size: 38.88px;
+                line-height: 149%;
+                letter-spacing: 0.01em;
+                color: #032433;
+                margin-bottom: 31px;
+
+                @media (max-width: 1280px) {
+                    font-size: 38px;
+                }
+                @media (max-width: 440px) {
+                    font-size: 32px;
+                }
+                @media (max-width: 380px) {
+                    font-size: 28px;
+                }
+                @media (max-width: 360px) {
+                    font-size: 26px;
+                }
+                @media (max-width: 320px) {
+                    margin-bottom: 18px;
+                    font-size: 24px;
+                }
+                br {
+                    @media (max-width: 380px) {
+                        display: none;
+                    }
+                }
+                .talent_highlight {
+                    color: var(--accent-red);
+                }
+            }
+
+            .para__text {
+                font-style: normal;
+                font-weight: 400;
+                font-size: 18px;
+                line-height: 182%;
+                letter-spacing: 0.01em;
+                text-transform: capitalize;
+                color: #032433;
+            }
+
+            .feature_box__title {
+                font-style: normal;
+                font-weight: 600;
+                font-size: 20px;
+                line-height: 182%;
+                letter-spacing: 0.01em;
+                text-transform: capitalize;
+                color: #032433;
+                margin-bottom: 20px;
+
+                @media (max-width: 440px) {
+                    font-size: 16px;
+                }
+                @media (max-width: 320px) {
+                    margin-bottom: 16px;
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+
+    .strategySection {
+        background: #fa1239;
+        border-radius: 19px;
+        padding: 30px 74px;
+        max-height: 352px;
+        position: relative;
+        margin-bottom: 200px;
+
+        @media (max-width: 1199px) {
+            max-height: 100%;
+            padding: 30px;
+        }
+        @media (max-width: 480px) {
+            padding: 15px;
+            margin-bottom: 40px;
+        }
+        h2 {
+            font-style: normal;
+            font-weight: 600;
+            font-size: 36px;
+            line-height: 182%;
+            text-align: center;
+            letter-spacing: 0.01em;
+            text-transform: capitalize;
+            color: #ffffff;
+            margin-bottom: 20px;
+            @media (max-width: 480px) {
+                font-size: 24px;
+                font-weight: 500;
+                line-height: 147%;
+            }
+        }
+        p {
+            font-style: normal;
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 182%;
+            text-align: center;
+            letter-spacing: 0.01em;
+            text-transform: capitalize;
+            color: #ffffff;
+            margin-bottom: 60px;
+            @media (max-width: 480px) {
+                font-size: 16px;
+                line-height: 176%;
+                margin-bottom: 32px;
+            }
+        }
+
+        .cards {
+            display: grid;
+            gap: 29px;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+
+            @media (max-width: 480px) {
+                grid-template-columns: 1fr;
+            }
+            .card {
+                min-height: 305px;
+                background: #ffffff;
+                box-shadow: 0px 3px 12.1px rgba(0, 0, 0, 0.25);
+                border-radius: 21px;
+                padding: 24px 30px;
+                display: flex;
+                flex-direction: column;
+                gap: 22px;
+                @media (max-width: 480px) {
+                    padding: 20px 14px;
+                    min-height: auto;
+                }
+                .card_img {
+                    height: 140px;
+                    width: 100%;
+                    .main_img {
+                        max-width: 100%;
+                        display: block;
+                        margin: 0 auto;
+                        object-fit: contain;
+                        object-position: center;
+                        height: auto;
+                    }
+                }
+
+                h3 {
+                    font-style: normal;
+                    font-weight: 400;
+                    font-size: 18px;
+                    line-height: 182%;
+                    text-align: center;
+                    letter-spacing: 0.01em;
+                    text-transform: capitalize;
+                    color: #032433;
+                }
+            }
+        }
+    }
+}
